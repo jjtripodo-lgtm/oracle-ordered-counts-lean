@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "papers": [
+    {
+      "source": "hexagon",
+      "id": "2612.07267",
+      "version": 1,
+      "scope": "Full-count identification and finite ordinary-count consequences for two known positive durations shared by the models. Finite results use Fin-indexed state spaces of size at most N. The general analytic lemma, factorial-moment variant, entropy production and statistical minimax claims are outside this map.",
+      "results": [
+        {
+          "label": "Theorem 1",
+          "declaration": "OracleCompleteInverse.generator_homogeneous_exact",
+          "source_path": "Solution/Base.lean",
+          "source_line": 3952,
+          "note": "Homogeneous inverse up to relabeling. Lean permits positive initial masses without normalization and does not require irreducibility."
+        },
+        {
+          "label": "Theorem 3 (stationary start)",
+          "declaration": "OraclePhysicalReverse.generator_switch_exact",
+          "source_path": "Solution/SwitchComplete.lean",
+          "source_line": 531,
+          "note": "Recover both generators and align the two intensity lists with a stationary first bin."
+        },
+        {
+          "label": "Theorem 3 (downstream)",
+          "declaration": "OraclePhysicalReverse.generator_downstream_exact",
+          "source_path": "Solution/SwitchComplete.lean",
+          "source_line": 644,
+          "note": "Without stationarity, recover the second generator and calibration alignment under the full-support hypothesis."
+        },
+        {
+          "label": "Section 5 and Appendix A.2 (Theorem 1)",
+          "declaration": "OracleActualRay.generator_homogeneous_finite_exact",
+          "source_path": "Solution.lean",
+          "source_line": 117,
+          "note": "Homogeneous inverse from the finite ordinary-count cutoff."
+        },
+        {
+          "label": "Appendix A.2 (count probabilities)",
+          "declaration": "OracleActualRay.generator_switch_finite_countMass",
+          "source_path": "Solution.lean",
+          "source_line": 154,
+          "note": "Finite agreement through the total-order cutoff implies agreement of the full two-window count law."
+        },
+        {
+          "label": "Appendix A.2 (Theorem 3, stationary start)",
+          "declaration": "OracleActualRay.generator_switch_finite_exact",
+          "source_path": "Solution.lean",
+          "source_line": 179,
+          "note": "Finite-count inverse for both generators with stationarity in the first bin."
+        },
+        {
+          "label": "Appendix A.2 (Theorem 3, downstream)",
+          "declaration": "OracleActualRay.generator_downstream_finite_exact",
+          "source_path": "Solution.lean",
+          "source_line": 204,
+          "note": "Finite-count inverse for the downstream generator and alignment without stationarity."
+        }
+      ]
+    }
+  ]
+}
